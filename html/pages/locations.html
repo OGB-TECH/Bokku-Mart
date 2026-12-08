@@ -1,0 +1,204 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Our Locations | Bokku Mart</title>
+
+    <!-- Base CSS -->
+    <link rel="stylesheet" href="../../css/base/reset.css">
+    <link rel="stylesheet" href="../../css/base/variables.css">
+    <link rel="stylesheet" href="../../css/base/typography.css">
+
+    <!-- Shared CSS -->
+    <link rel="stylesheet" href="../../css/components/header.css">
+    <link rel="stylesheet" href="../../css/components/footer.css">
+
+    <!-- Page CSS -->
+    <link rel="stylesheet" href="../../css/pages/locations.css">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+    <!-- Leaflet Map CSS -->
+    <link
+        rel="stylesheet"
+        href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+    />
+
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header id="main-header"></header>
+
+    <!-- MAIN CONTENT -->
+    <main class="locations-page">
+
+        <!-- PAGE HEADING -->
+        <section class="locations-heading">
+
+            <h1>Our Stores</h1>
+
+            <p>Locate bokku! Store nearest to you!</p>
+
+        </section>
+
+
+        <!-- STORE LOCATOR -->
+        <section class="store-locator">
+
+            <!-- STORE LIST -->
+            <div class="store-list-section">
+
+                <!-- SEARCH INPUT -->
+                <div class="store-search">
+
+                    <input
+                        type="search"
+                        id="store-search"
+                        placeholder="Enter address or zip code..."
+                        aria-label="Search for a store">
+
+                    <button type="button" aria-label="Search stores">
+                        <i class="fa-solid fa-magnifying-glass"></i>
+                    </button>
+
+                </div>
+
+
+                <!-- STORE RESULTS -->
+                <div class="store-results">
+
+                    <!-- STORE 1 -->
+                    <article class="store-card" data-store="ikeja">
+
+                        <h2>Bokku! Mart Ago Palace Way</h2>
+
+                        <span class="store-status">
+                            
+                        </span>
+
+                        <p>
+                            90 Ago Palace Way<br>
+                            Ikeja, Lagos 102214<br>
+                            NG
+                        </p>
+
+                        <p class="store-hours">
+                            
+                        </p>
+
+                    </article>
+
+
+                    <!-- STORE 2 -->
+                    <article class="store-card" data-store="lagos">
+
+                        <h2>Bokku! Mart Abubakar Road</h2>
+
+                        <span class="store-status ">
+                            
+                        </span>
+
+                        <p>
+                            3 Abubakar Street<br>
+                            Lagos, Lagos 100151<br>
+                            NG
+                        </p>
+
+                        <p class="store-hours">
+                            
+                        </p>
+
+                    </article>
+
+
+                    <!-- STORE 3 -->
+                    <article class="store-card" data-store="bariga">
+
+                        <h2>Bokku! Mart Abule Okuta Road, Bariga</h2>
+
+                        <span class="store-status ">
+                            
+                        </span>
+
+                        <p>
+                            Ikeja, Lagos 102216<br>
+                            NG
+                        </p>
+
+                        <p class="store-hours">
+                            
+                        </p>
+
+                    </article>
+
+
+                    <!-- STORE 4 -->
+                    <article class="store-card" data-store="ikorodu">
+
+                        <h2>Bokku! Mart Adamo</h2>
+
+                        <span class="store-status">
+                            
+                        </span>
+
+                        <p>
+                            Ikorodu, Lagos 104101<br>
+                            NG
+                        </p>
+
+                        <p class="store-hours">
+                            
+                        </p>
+
+                    </article>
+
+                </div>
+
+
+                <!-- SHOW MORE BUTTON -->
+                <div class="show-more-container">
+
+                    <button type="button" id="show-more-stores">
+                        Show more
+                        <i class="fa-solid fa-chevron-down"></i>
+                    </button>
+
+                </div>
+
+            </div>
+
+
+            <!-- MAP -->
+            <div class="store-map-section">
+
+                <div id="store-map">
+                    <!-- Interactive map will be added with JavaScript -->
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- FOOTER -->
+    <footer id="main-footer"></footer>
+
+
+    <!-- SHARED JAVASCRIPT -->
+    <script type="module" src="../../js/shared/navigation.js"></script>
+
+    <!-- PAGE JAVASCRIPT -->
+    <script type="module" src="../../js/pages/locations.js"></script>
+
+</body>
+
+</html>
