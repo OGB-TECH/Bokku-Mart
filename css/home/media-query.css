@@ -1,0 +1,56 @@
+/* ========================================
+   RESPONSIVE DESIGN - MOBILE
+======================================== */
+
+@media screen and (max-width: 768px) {
+
+    /* MAIN SECTION */
+    main {
+        padding-top: 15vh;
+        min-height: 90vh;
+    }
+
+    /* HERO SECTION */
+    .hero {
+        padding: 0 3%;
+    }
+    
+
+    /* SLIDES WRAPPER */
+    .hero-slider,
+    .hero-slides {
+        width: 100%;
+        height: 100%;
+    }
+
+    .hero-slides {
+        aspect-ratio: unset;
+        height: 65vh;
+        min-height: 350px;
+        max-height: 550px;
+    }
+
+    /* SLIDE IMAGES */
+    .hero-slide img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        padding: 0;
+    }
+
+    /* SLIDER BUTTONS */
+    .slider-btn {
+        width: 35px;
+        height: 35px;
+        font-size: 15px;
+    }
+
+    .prev-btn {
+        left: 5px;
+    }
+
+    .next-btn {
+        right: 5px;
+    }
+
+}

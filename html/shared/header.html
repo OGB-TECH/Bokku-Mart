@@ -1,66 +1,109 @@
     
 
-        <nav class="navbar">
+        
+<nav class="navbar">
+
+    <!-- Bokku Logo -->
+    <a href="../../html/home/index.html" class="logo">
+        <img src="../../assets/logos/logo-Bokku.svg"
+             alt="Bokku Mart Logo">
+    </a>
+
+    <!-- Hamburger Button -->
+    <button class="menu-toggle"
+            type="button"
+            aria-label="Open navigation menu"
+            aria-expanded="false"
+            aria-controls="mobile-menu">
+        <span></span>
+        <span></span>
+        <span></span>
+    </button>
+
+    <!-- Mobile Menu Overlay -->
+    <div class="mobile-menu-overlay"></div>
+
+    <!-- Navigation Drawer -->
+    <aside class="mobile-menu" id="mobile-menu">
+
+        <!-- Drawer Header -->
+        <div class="mobile-menu-header">
 
             <!-- Bokku Logo -->
-            <a href="index.html" class="logo">
+            <a href="../../html/home/index.html" class="mobile-logo">
                 <img src="../../assets/logos/logo-Bokku.svg"
                      alt="Bokku Mart Logo">
             </a>
 
-            <!-- Navigation Links -->
-            <ul class="nav-links">
+            <!-- Close Button -->
+            <button class="menu-close"
+                    type="button"
+                    aria-label="Close navigation menu">
+                &times;
+            </button>
 
-                <li>
-                    <a href="../../html/home/index.html">Home</a>
-                </li>
+        </div>
 
-                <li>
-                    <a href="../pages/work-with-us.html">
-                        Work With Us
-                    </a>
-                </li>
+        <!-- Navigation Links -->
+        <ul class="nav-links" id="primary-navigation">
 
-                <li class="dropdown">
-                    <button class="dropdown-toggle" type="button">
-                        Partner With Us
-                        <span class="dropdown-arrow">&#8964;</span>
-                    </button>
+            <li>
+                <a href="../../html/home/index.html">Home</a>
+            </li>
 
-                    <ul class="dropdown-menu">
-                        <li>
-                            <a href="../../html/pages/suppliers.html">Suppliers</a>
-                        </li>
+            <li>
+                <a href="../pages/work-with-us.html">
+                    Work With Us
+                </a>
+            </li>
 
-                        <li>
-                            <a href="../../html/pages/landlord-and-agencies.html">
-                                Landlord &amp; Agencies
-                            </a>
-                        </li>
-                    </ul>
-                </li>
+            <li class="dropdown">
 
-                <li>
-                    <a href="../pages/locations.html">
-                        Locations
-                    </a>
-                </li>
+                <button class="dropdown-toggle" type="button">
+                    Partner With Us
+                    <span class="dropdown-arrow">&#8964;</span>
+                </button>
 
-                <li>
-                    <a href="../pages/about.html">
-                        About Us
-                    </a>
-                </li>
+                <ul class="dropdown-menu">
+                    <li>
+                        <a href="../../html/pages/suppliers.html">
+                            Suppliers
+                        </a>
+                    </li>
 
-                <li>
-                    <!-- Language / Globe Icon -->
-                    <a href="https://www.bokku.com/" class="language-icon" aria-label="Language options">
-                        <i class="fa-solid fa-globe"></i>
-                    </a>
-                </li>
+                    <li>
+                        <a href="../../html/pages/landlord-and-agencies.html">
+                            Landlord &amp; Agencies
+                        </a>
+                    </li>
+                </ul>
 
-            </ul>
+            </li>
 
+            <li>
+                <a href="../pages/locations.html">
+                    Locations
+                </a>
+            </li>
 
-        </nav>
+            <li>
+                <a href="../pages/about.html">
+                    About Us
+                </a>
+            </li>
+
+            <li>
+                <a href="https://www.bokku.com/"
+                   class="language-icon"
+                   aria-label="Language options">
+                    <i class="fa-solid fa-globe"></i>
+                </a>
+            </li>
+
+        </ul>
+
+    </aside>
+
+</nav>
+
 
