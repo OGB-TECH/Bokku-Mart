@@ -28,3 +28,27 @@
     margin-top: 10px;
     font-size: 18px;
 }
+
+/* ========================================
+   TABLET AND MOBILE
+======================================== */
+
+@media screen and (max-width: 900px) {
+    /* FOOTER */
+    #main-footer {
+        height: 20vh;
+    }
+
+    #main-footer h2 {
+        font-size: 20px;
+    }
+    
+    .social-links a i {
+        font-size: 18px;
+        padding: 7px 7px;
+    }
+
+    #main-footer p {
+        font-size: 12px;
+    }
+}
