@@ -1,0 +1,37 @@
+/* ========================================
+   RESPONSIVE DESIGN - MOBILE
+======================================== */
+
+@media screen and (max-width: 768px) {
+    /* MAIN */
+    main {
+        padding-top: 10vh;
+    }
+
+    /* LOCATION PAGE */
+    .locations-heading {
+        padding: 15px;
+    }
+
+    .locations-heading h1 {
+        font-size: 20px;
+    }
+
+    .locations-heading p {
+        font-size: 15px;
+    }
+
+    /* STORE LOCATOR */
+    .store-locator {
+        display: flex;
+        flex-direction: column;
+    }
+
+    .store-map-section {
+        order: 1;
+    }
+
+    .store-list-section {
+        order: 2;
+    }
+}
