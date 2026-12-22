@@ -110,3 +110,18 @@
         word-spacing: 2px;
     }
 }
+
+/* ========================================
+   LARGE DESKTOP SCREENS
+======================================== */
+
+@media screen and (min-width: 1441px) {
+
+    main {
+        padding-top: 9vh;
+    }
+
+    .build-our-stores p {
+        word-spacing: 5px;
+    }
+}

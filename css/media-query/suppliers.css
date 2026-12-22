@@ -131,3 +131,30 @@
         font-size: 15px;
     }
 }
+
+/* ========================================
+   LARGE DESKTOP SCREENS
+======================================== */
+
+@media screen and (min-width: 1441px) {
+
+    main {
+        padding-top: 9vh;
+    }
+
+    .suppliers-section {
+        padding: 0 4%;
+    }
+
+    .suppliers-section-2 {
+        padding: 0 4%;
+    }
+
+    .suppliers-section-2 {
+        gap: 5%;
+    }
+
+    .container {
+        width: 900px;
+    }
+}

@@ -35,3 +35,15 @@
         order: 2;
     }
 }
+
+/* ========================================
+   LARGE DESKTOP SCREENS
+======================================== */
+
+@media screen and (min-width: 1441px) {
+
+    main {
+        padding-top: 9vh;
+        min-height: 90vh;
+    }
+}

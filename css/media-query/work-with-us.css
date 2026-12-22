@@ -125,3 +125,40 @@
     height: 5px;
     }
 }
+
+/* ========================================
+   LARGE DESKTOP SCREENS
+======================================== */
+
+@media screen and (min-width: 1441px) {
+
+    main {
+        padding-top: 9vh;
+    }
+
+    .work-intro {
+        width: 90%;
+    }
+
+    .job-categories {
+        width: 90%;
+    }
+
+    .job-category-heading{
+        min-height: 300px;
+    }
+
+    .job-category-heading img {
+        width: 250px;
+        height: 200px;
+    }
+
+    .job-dialog-heading {
+        width: 25%;
+        height: 5vh;
+    }
+
+    .work-apply {
+        height: 20vh;
+    }
+}

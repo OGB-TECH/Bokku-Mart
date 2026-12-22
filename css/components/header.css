@@ -394,4 +394,42 @@
 
 }
 
+/* ========================================
+   LARGE DESKTOP SCREENS
+======================================== */
+
+@media screen and (min-width: 1441px) {
+
+    #main-header{
+        height: 9vh;
+    }
+
+    .navbar {
+        padding: 20px 6%;
+    }
+
+    .nav-links a.active {
+        border-bottom: 3px solid var(--primary-color);
+    }
+
+    .logo img {
+        width: 220px;
+        height: auto;
+    }
+
+    .nav-links {
+        gap: 65px;
+    }
+
+    .nav-links a,
+    .dropdown-toggle {
+        font-size: 22px;
+    }
+
+    .language-icon i {
+        font-size: 32px;
+    }
+
+}
+
 
