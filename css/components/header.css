@@ -398,7 +398,7 @@
    LARGE DESKTOP SCREENS
 ======================================== */
 
-@media screen and (min-width: 1441px) {
+@media screen and (min-width: 1700px) {
 
     #main-header{
         height: 9vh;
