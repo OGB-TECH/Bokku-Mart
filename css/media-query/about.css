@@ -1,0 +1,71 @@
+/* ========================================
+   RESPONSIVE DESIGN - MOBILE
+======================================== */
+
+@media screen and (max-width: 768px) {
+    /* MAIN */
+    main {
+        padding-top: 10vh;
+    }
+
+    /* ABOUT INTRO */
+    .about-intro {
+        padding: 0 4%;
+        text-align: start;
+    }
+
+    .about-intro h1 {
+        font-size: 20px;
+    }
+
+    .section-line-head {
+        width: 80px;
+        height: 6px;
+        margin: 15px 0;
+    }
+
+    .about-section {
+        grid-template-columns: 1fr;
+        padding: 0 4%;
+        gap: 3%;
+    }
+
+    /* TEXT CONTENT */
+    .section-line {
+        width: 75px;
+        height: 6px;
+    }
+
+    .about-content h1 {
+        font-size: 20px;
+        margin-top: 15px;
+    }
+
+    .about-content p {
+        font-size: 15px;
+        word-spacing: 3px;
+        margin-bottom: 5px;
+    }
+
+    /* ABOUT IMAGES */
+    .about-images {
+        gap: 10px;
+        margin-top: 5px;
+        margin-bottom: 50px;
+    }
+
+    .about-images img {
+        width: 100%;
+    }
+}
+
+/* ========================================
+   LARGE DESKTOP SCREENS
+======================================== */
+
+@media screen and (min-width: 1700px) {
+    
+    main {
+        padding-top: 9vh;
+    }
+}

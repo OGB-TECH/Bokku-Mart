@@ -1,0 +1,435 @@
+
+/* HEADER */
+#main-header {
+    width: 100%;
+    height: 15vh;
+    position: fixed;
+    z-index: 2000;
+    background-color: var(--bg-header);
+    border-bottom: 20px solid var(--secondary-color);
+}
+
+/* NAVBAR */
+.navbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 15px 5%;
+}
+
+/* LOGO */
+.logo img {
+    width: 200px;
+    height: 48px;
+    display: block;
+    margin-left: -30px;
+    margin-top: 5px;
+}
+
+/* NAVIGATION LINKS */
+.nav-links {
+    display: flex;
+    align-items: right;
+    gap: 55px;
+    list-style: none;
+}
+
+/* NAVIGATION TEXT */
+.nav-links a {
+    color: var(--secondary-color);
+    text-decoration: none;
+    font-size: 20px;
+    font-weight: 700;
+    padding-bottom: 8px;
+    border-bottom: 2px solid transparent;
+    transition: color 0.3s ease;
+}
+
+
+.nav-links a.active {
+    border-bottom: 2px solid var(--primary-color);
+}
+
+/* LANGUAGE ICON */
+.language-icon i {
+    color: var(--secondary-color);
+    font-size: 30px;
+    text-decoration: none;
+    margin-right: -10px;
+}
+
+
+/* ========================================
+   PARTNER WITH US DROPDOWN
+======================================== */
+
+.nav-links .dropdown {
+    position: relative;
+}
+
+/* Dropdown toggle button */
+.dropdown-toggle {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+
+    padding: 0;
+    border: none;
+    background: none;
+
+    color: var(--secondary-color);
+    font-family: inherit;
+    font-size: 20px;
+    font-weight: 700;
+
+    cursor: pointer;
+}
+
+.dropdown-toggle:hover {
+    border-bottom: 2px solid var(--secondary-color);
+}
+
+/* Dropdown arrow */
+.dropdown-arrow {
+    font-size: 20px;
+    margin-top: -10px;
+}
+
+/* Dropdown menu */
+.dropdown-menu {
+    position: absolute;
+    top: 100%;
+    left: 50%;
+    transform: translateX(-50%);
+
+    display: none;
+    min-width: 280px;
+
+    padding: 8px 0;
+    margin: 0;
+
+    list-style: none;
+    background-color: white;
+
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+
+    z-index: 1001;
+}
+
+/* Dropdown links */
+.dropdown-menu li a {
+    display: block;
+    padding: 12px 18px;
+
+    color: var(--text-secondary);
+    font-size: 20px;
+    font-weight: 700;
+    text-align: center;
+
+    text-decoration: none;
+    white-space: nowrap;
+}
+
+/* Dropdown link hover */
+.dropdown-menu li a:hover {
+    text-decoration: underline;
+}
+
+/* Show dropdown on hover or keyboard focus */
+.dropdown:hover .dropdown-menu,
+.dropdown:focus-within .dropdown-menu {
+    display: block;
+}
+
+
+
+/* ========================================
+   MOBILE SIDE DRAWER
+======================================== */
+
+/* Desktop defaults */
+.mobile-menu {
+    display: contents;
+}
+
+.menu-toggle {
+    display: none;
+}
+
+.mobile-menu-header,
+.mobile-menu-overlay,
+.menu-close {
+    display: none;
+}
+
+
+/* ========================================
+   TABLET AND MOBILE
+======================================== */
+
+@media screen and (max-width: 900px) {
+
+    /* Header */
+    #main-header {
+    width: 100%;
+    height: 10vh;
+    border-bottom: 8px solid var(--secondary-color);
+    }
+
+    /* LOGO */
+    .logo img {
+        width: 140px;
+        height: 30px;
+    }
+
+    /* Show hamburger button */
+    .menu-toggle {
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+
+        width: 18px;
+        height: 12px;
+        padding: 0;
+
+        border: none;
+        background: none;
+        cursor: pointer;
+
+        position: relative;
+        z-index: 1001;
+    }
+
+    /* Hamburger lines */
+    .menu-toggle span {
+        display: block;
+        width: 100%;
+        height: 3px;
+
+        background-color: var(--secondary-color);
+        border-radius: 3px;
+    }
+
+
+    /* ========================================
+       DARK OVERLAY
+    ======================================== */
+
+    .mobile-menu-overlay {
+        display: block;
+
+        position: fixed;
+        inset: 0;
+
+        background-color: rgba(0, 0, 0, 0.6);
+
+        opacity: 0;
+        visibility: hidden;
+        pointer-events: none;
+
+        z-index: 1001;
+        transition: opacity 0.3s ease, visibility 0.3s ease;
+    }
+
+    .mobile-menu-overlay.is-visible {
+        opacity: 1;
+        visibility: visible;
+        pointer-events: auto;
+    }
+
+
+    /* ========================================
+       SIDE DRAWER
+    ======================================== */
+
+    .mobile-menu {
+        display: block;
+
+        position: fixed;
+        top: 0;
+        right: 0;
+
+        width: min(85%, 380px);
+        height: 100vh;
+        height: 100dvh;
+
+        padding: 30px 25px;
+
+        background-color: var(--bg-header);
+
+        overflow-y: auto;
+
+        transform: translateX(100%);
+        visibility: hidden;
+
+        z-index: 1002;
+
+        transition: transform 0.35s ease, visibility 0.35s ease;
+    }
+
+    /* Open drawer */
+    .mobile-menu.is-open {
+        transform: translateX(0);
+        visibility: visible;
+    }
+
+
+    /* ========================================
+       DRAWER HEADER
+    ======================================== */
+
+    .mobile-menu-header {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+
+        width: 100%;
+        margin-bottom: 55px;
+    }
+
+    /* Drawer logo */
+    .mobile-logo img {
+        width: 150px;
+        height: auto;
+        display: block;
+    }
+
+    /* Close button */
+    .menu-close {
+        display: block;
+
+        padding: 0;
+        border: none;
+        background: none;
+
+        color: var(--secondary-color);
+        font-size: 38px;
+        font-weight: normal;
+        line-height: 1;
+
+        cursor: pointer;
+    }
+
+
+    /* ========================================
+       DRAWER NAVIGATION LINKS
+    ======================================== */
+
+    .mobile-menu .nav-links {
+        display: flex;
+        flex-direction: column;
+        align-items: flex-start;
+
+        gap: 35px;
+
+        width: 100%;
+        padding: 0;
+        margin: 0;
+
+        list-style: none;
+    }
+
+    .mobile-menu .nav-links li {
+        width: 100%;
+    }
+
+    .mobile-menu .nav-links a {
+        display: block;
+
+        color: var(--secondary-color);
+        font-size: 20px;
+        font-weight: 700;
+
+        text-decoration: none;
+        border-bottom: none;
+        padding: 0;
+    }
+
+    /* Partner dropdown */
+    .mobile-menu .dropdown {
+        display: flex;
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .mobile-menu .dropdown-toggle {
+        color: var(--secondary-color);
+        font-size: 20px;
+    }
+
+    .mobile-menu .dropdown-menu {
+        position: static;
+        transform: none;
+
+        min-width: 0;
+        width: 100%;
+
+        margin-top: 15px;
+        padding: 0 0 0 15px;
+
+        background: transparent;
+        box-shadow: none;
+        border-radius: 0;
+    }
+
+    .mobile-menu .dropdown-menu li a {
+        color: var(--secondary-color);
+        font-size: 17px;
+        padding: 10px 0;
+        text-align: left;
+        white-space: normal;
+    }
+
+    /* Language icon */
+    .mobile-menu .language-icon i {
+        display: none;
+    }
+
+
+    /* Prevent background page scrolling */
+    body.menu-open {
+        overflow: hidden;
+    }
+
+}
+
+/* ========================================
+   LARGE DESKTOP SCREENS
+======================================== */
+
+@media screen and (min-width: 1700px) {
+
+    #main-header{
+        height: 9vh;
+    }
+
+    .navbar {
+        padding: 20px 6%;
+    }
+
+    .nav-links a.active {
+        border-bottom: 3px solid var(--primary-color);
+    }
+
+    .logo img {
+        width: 220px;
+        height: auto;
+    }
+
+    .nav-links {
+        gap: 65px;
+    }
+
+    .nav-links a,
+    .dropdown-toggle {
+        font-size: 22px;
+    }
+
+    .language-icon i {
+        font-size: 32px;
+    }
+
+}
+
+
