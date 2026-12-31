@@ -1,0 +1,261 @@
+```html
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="Get in touch with Bokku Mart.">
+
+    <title>Bokku Mart | Form</title>
+
+    <!-- CSS Files -->
+    <link rel="stylesheet" href="../../css/base/reset.css">
+    <link rel="stylesheet" href="../../css/base/variables.css">
+    <link rel="stylesheet" href="../../css/base/typography.css">
+    <link rel="stylesheet" href="../../css/components/header.css">
+    <link rel="stylesheet" href="../../css/components/footer.css">
+    <link rel="stylesheet" href="../../css/components/forms.css">
+    <link rel="stylesheet" href="../../css/pages/bokku-jobs.css">
+    <link rel="stylesheet" href="../../css/pages/media-query.css">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+</head>
+
+<body>
+
+    <!-- ================= HEADER ================= -->
+
+    <header id="main-header">
+
+        <!-- Add the header and navigation HTML -->
+
+    </header>
+
+
+    <!-- ================= MAIN CONTENT ================= -->
+
+    <main>
+
+        <div class="container">
+
+            <img src="../../assets/logos/yellow-blue.jpg" class="logo" alt="Bokku Mart Logo Yellow">
+
+            <div class="form-section">
+
+                <!-- FORM HEADING -->
+
+                <div class="form-heading">
+
+                    <div class="text-heading">
+                        <h1>Join Bokku!</h1>
+                        <p>Please fill the form below to apply for a position with us.</p>
+                    </div>
+                    
+                    <div class="logo-heading">
+
+                        <img src="../../assets/logos/blue_yellow.jpg" class="logo-b" alt="Bokku Mart Logo Blue">
+
+                    </div>
+
+                </div>
+
+                <!-- FORM  HEADING TWO -->
+
+                <div class="form-heading-2">
+
+                    <h1>All field marked with * are required and must be filled.</h1>
+                </div>
+
+                <!-- APPLICATION FORM -->
+
+                <form action="#" method="POST" enctype="multipart/form-data">
+
+                    <!-- RESUME UPLOAD -->
+                    <div class="form-group upload-group">
+
+                        <label for="resume">Upload Resume <span class="asterisk">*</span></label>
+
+                        <div class="upload-box">
+                            
+                            <input type="file" id="resume" name="resume" accept=".pdf,.doc,.docx" required>
+
+                            <label for="resume" class="upload-label">
+
+                                <i class="fa-solid fa-cloud-arrow-up"></i>
+
+                                <strong>Upload a File</strong>
+
+                                <span>Drag and drop files here</span>
+
+                            </label>
+
+                        </div>
+                    </div>
+
+                    <!-- FULL NAME -->
+                    <div class="form-group">
+
+                        <label>Full Name <span class="asterisk">*</span></label>
+
+                        <div class="input-group">
+
+                            <input type="text" id="first-name" name="first_name" autocomplete="given-name" required>
+
+                            <label for="first-name">First Name</label>
+
+                        </div>
+
+                        <div class="input-group">
+
+                            <input type="text" id="last-name" name="last_name" autocomplete="family-name" required>
+
+                            <label for="last-name">Last Name</label>
+                        </div>
+
+                    </div>
+
+                    <!-- PHONE NUMBER -->
+                    <div class="form-group">
+
+                        <label for="phone">Phone Number <span class="asterisk">*</span></label>
+
+                        <input type="tel" id="phone" name="phone" placeholder="(000) 000-00000" autocomplete="tel" required>
+
+                    </div>
+
+                    <!-- CURRENT ADDRESS -->
+                    <div class="form-group address-group">
+
+                        <label for="street-address">Current Address <span class="asterisk">*</span></label>
+
+                        <div class="input-group">
+
+                            <input type="text" id="street-address" name="street_address" autocomplete="address-line1" required>
+
+                            <label for="street-address">Street Address</label>
+
+                        </div>
+
+                        <!-- Street Address Line 2 -->
+                        <div class="input-group">
+
+                            <input type="text" id="address-line-2" name="address_line_2" autocomplete="address-line2">
+
+                            <label for="address-line-2">Street Address Line 2</label>
+
+                        </div>
+
+                        <!-- City and State -->
+                        <div class="input-group">
+
+                            <input type="text" id="city" name="city" autocomplete="address-level2" required>
+
+                            <label for="city">City</label>
+
+                        </div>
+
+                        <div class="input-group">
+
+                            <input type="text" id="state" name="state" autocomplete="address-level1" required>
+
+                            <label for="state">State / Province</label>
+
+                        </div>
+
+                    </div>
+
+                    <!-- APPLYING FOR POSITION -->
+                    <div class="form-group">
+
+                        <label for="position">Applying for Position <span class="asterisk">*</span></label>
+
+                        <select id="position" name="position" required>
+
+                            <option value="" selected disabled>Select a position</option>
+
+                            <option value="baker">Baker</option>
+
+                            <option value="store">Store Supervisor</option>
+
+                            <option value="assistant">Assistant Store Supervisor</option>
+
+                            <option value="sales-full-time">Sales Associate-Full Time</option>
+
+                            <option value="sales-part-time">Sales Associate-Part Time</option>
+
+                            <option value="stock">Picker Warehouse</option>
+
+                            <option value="checker">Checker Warehouse</option>
+
+                            <option value="delivery">Truck Driver</option>
+
+                            <option value="general">General Associate</option>
+
+                            <option value="bakery">Bakery Maintenance</option>
+
+                            <option value="accounting">Accounting Assistant</option>
+
+                            <option value="site-finder">Site Finder</option>
+
+                        </select>
+
+                    </div>
+
+                    <!-- EMAIL ADDRESS -->
+                    <div class="form-group">
+
+                        <label for="email">Email Address <span class="asterisk">*</span></label>
+
+                        <input type="email" id="email" name="email" placeholder="ex: name@mail.com" autocomplete="email" required>
+
+                        <small>example@example.com</small>
+
+                    </div>
+
+
+                    <!-- SUBMIT BUTTON -->
+                    <div class="form-actions">
+
+                        <button type="button" class="save-btn">Save</button>
+
+                        <button type="submit" class="submit-btn">Submit</button>
+
+                    </div>
+
+                    <!-- FORM BRANDING -->
+                    <div class="form-branding">
+
+                        <p>Powered by <strong>Bokku Mart</strong></p>
+
+                    </div> 
+
+                </form>
+
+            </div>
+
+        </div>
+
+    </main>
+
+
+    <!-- ================= FOOTER ================= -->
+
+    <footer id="main-footer">
+
+        <!-- Add the footer HTML -->
+
+    </footer>
+
+
+    <!-- JavaScript -->
+    <script type="module" src="../../js/shared/navigation.js"></script>
+    <script src="../../js/pages/form.js" defer></script>
+    <script src="../../js/pages/media-query.js" defer></script>
+
+</body>
+
+</html>

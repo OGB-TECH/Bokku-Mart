@@ -13,7 +13,7 @@
 
     .work-banner {
         width: 100%;
-        height: 22vh;
+        height: auto;
         border-bottom: 5px solid var(--secondary-color);
     }
 
@@ -154,8 +154,15 @@
     }
 
     .job-dialog-heading {
-        width: 25%;
-        height: 5vh;
+        position: sticky;
+        top: 0;
+        width: 100%;
+        height: auto;
+        background: var(--primary-color);
+    }
+
+    .job-dialog-body {
+        margin-top: 10px;
     }
 
     .work-apply {

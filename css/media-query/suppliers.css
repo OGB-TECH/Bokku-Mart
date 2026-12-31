@@ -9,9 +9,10 @@
     }
 
     /* SUPPLIER SECTION */
-    .suppliers-section {
+    .suppliers-section,
+    .suppliers-section-2 {
         grid-template-columns: 1fr;
-        gap: 5%;
+        gap: 20px;
         padding: 0 5%;
     }
 
@@ -53,12 +54,6 @@
 
     .suppliers-images img {
         width: 95%;
-    }
-
-    /* SUPPLIER SECTION 2 */ 
-    .suppliers-section-2 {
-        grid-template-columns: 1fr;
-        padding: 0 5%;
     }
 
     /* TEXT CONTENT 2 */
@@ -154,7 +149,4 @@
         gap: 5%;
     }
 
-    .container {
-        width: 900px;
-    }
 }

@@ -20,6 +20,9 @@
      --btn-secondary: #125fb8;
      --btn-bg: #ffffff1a;
      --btn-close: #3285cf;
+     --btn-hover: #888b92;
+     --btn-green: #16b85c;
+     --btn-hover-green: #0e8c3a;
  
      /* Text Colours */
      --text-primary: #242424;
@@ -33,5 +36,21 @@
      --black: #000;
      --bg: #f7fafc;
      --border: #d6e4f6;
-     
+     --smoke: #ffffe5;
+     --asterisk: #a70000;
    }
+
+   :root {
+      --header-height: 100px;
+    }
+
+/* =========================================================
+   BREAKPOINTS 768px, 1200px, 1700px
+   Change a breakpoint here and it updates everywhere.
+   ========================================================= */
+    
+    @media screen and (max-width: 1200px) {
+        :root {
+            --header-height: 70px;
+        }
+    }

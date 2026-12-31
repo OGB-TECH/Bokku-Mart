@@ -5,7 +5,7 @@
 main{
     width: 100%;
     min-height: 100vh;
-    padding-top: 18vh;
+    padding-top: var(--header-height);
 }
 
 /* MAIN TWO-COLUMN LAYOUT */
@@ -154,8 +154,8 @@ main{
 }
 
 .container {
-    width: 630px;
-    height: 350px;
+    width: 100%;
+    height: auto;
     background: var(--bg-text);
     padding: 0 25px 20px 25px;
 }

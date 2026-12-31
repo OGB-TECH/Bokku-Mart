@@ -1,0 +1,113 @@
+body {
+    background: url('../../assets/images/form_bg.jfif') center center no-repeat;
+    background-size: cover;
+    background-attachment: fixed;
+}
+
+/* ========================================
+    MAIN SECTION
+======================================== */
+
+main{
+    width: 100%;
+    min-height: 100vh;
+    padding-top: var(--header-height);
+    display: flex;
+    justify-content: center;
+}
+
+/* ========================================
+    CONTAINER  
+======================================== */
+
+.container {
+    width: 60%;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px;
+    background: url('../../assets/images/bg_form.avif') center center no-repeat;
+    background-size: cover;
+    border-radius: 20px;
+}
+
+.logo {
+    width: 200px;
+    height: auto;
+    margin: 20px auto 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.logo img {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+/* ========================================
+    FORM SECTION
+======================================== */
+
+.form-section {
+    width: 100%;
+    margin: 20px auto;
+    background: var(--primary-color);
+    padding: 20px 30px;
+}
+
+.form-section>div {
+    padding: 30px;
+    margin: 20px auto;
+}
+
+.form-heading {
+    display: grid;
+    grid-template-columns: 70% 30%;
+    gap: 5px;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    position: relative;
+    border-bottom: none;
+}
+
+.form-heading::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 15px;
+    width: 92%;
+    height: 1px;
+    background: var(--text-gray);
+}
+
+.text-heading h1 {
+    font-size: 2.5rem;
+    font-weight: 600;
+    color: var(--text-gray);
+}
+
+.text-heading p {
+    font-size: 1.4rem;
+    color: var(--text-gray);
+}
+
+.logo-b {
+    width: 200px;
+    height: auto;
+    margin: 20px auto 0;
+}
+
+.form-heading-2 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.form-heading-2 h1 {
+    font-size: 1.4rem;
+    font-weight: 600;
+    color: var(--text-gray);
+}
+
+

@@ -27,7 +27,7 @@
     .about-section {
         grid-template-columns: 1fr;
         padding: 0 4%;
-        gap: 3%;
+        gap: 20px;
     }
 
     /* TEXT CONTENT */

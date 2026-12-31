@@ -8,7 +8,7 @@ const workBannerImage = document.querySelector(".work-banner img");
 
 // SET MOBILE BREAKPOINT
 
-const mobileScreenn = window.matchMedia("(max-width: 768px");
+const mobileScreenn = window.matchMedia("(max-width: 768px)");
 
 // FUNCTION TO CHANGE BANNER IMAGE
 
