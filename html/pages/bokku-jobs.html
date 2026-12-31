@@ -18,7 +18,6 @@
     <link rel="stylesheet" href="../../css/components/footer.css">
     <link rel="stylesheet" href="../../css/components/forms.css">
     <link rel="stylesheet" href="../../css/pages/bokku-jobs.css">
-    <link rel="stylesheet" href="../../css/pages/media-query.css">
 
     <!-- Font Awesome -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
@@ -35,6 +34,20 @@
 
     </header>
 
+    <!-- FORM ERROR NOTIFICATION -->
+    <div class="form-error-banner" id="form-error-banner" role="alert" aria-live="polite">
+
+        <p>
+            There are <strong id="error-count">0</strong>
+            errors in this page. Please correct them before moving on.
+        </p>
+
+        <button type="button" id="see-errors-btn">
+            See Errors
+        </button>
+
+    </div>
+
 
     <!-- ================= MAIN CONTENT ================= -->
 
@@ -42,7 +55,7 @@
 
         <div class="container">
 
-            <img src="../../assets/logos/yellow-blue.jpg" class="logo" alt="Bokku Mart Logo Yellow">
+            <img src="../../assets/logos/yellow-blue.jpg" class="logo-y" alt="Bokku Mart Logo Yellow">
 
             <div class="form-section">
 
@@ -253,8 +266,7 @@
 
     <!-- JavaScript -->
     <script type="module" src="../../js/shared/navigation.js"></script>
-    <script src="../../js/pages/form.js" defer></script>
-    <script src="../../js/pages/media-query.js" defer></script>
+    <script src="../../js/services/validations.js" defer></script>
 
 </body>
 

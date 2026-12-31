@@ -30,7 +30,7 @@ main{
     border-radius: 20px;
 }
 
-.logo {
+.logo-y {
     width: 200px;
     height: auto;
     margin: 20px auto 0;
@@ -39,7 +39,7 @@ main{
     align-items: center;
 }
 
-.logo img {
+.logo-y img {
     display: block;
     width: 100%;
     height: auto;
@@ -110,4 +110,90 @@ main{
     color: var(--text-gray);
 }
 
+/* ========================================
+   FORM ERROR NOTIFICATION
+======================================== */
 
+.form-error-banner {
+    position: fixed;
+
+    top: var(--header-height);
+    left: 0;
+
+    width: 100%;
+    min-height: 75px;
+
+    display: none;
+    justify-content: center;
+    align-items: center;
+
+    gap: 40px;
+
+    padding: 12px 25px;
+
+    background-color: #dc2626;
+    color: white;
+
+    z-index: 1900;
+
+    box-shadow: 0 3px 8px rgba(0, 0, 0, 0.15);
+}
+
+/* Show notification */
+
+.form-error-banner.is-visible {
+    display: flex;
+}
+
+/* Error message */
+
+.form-error-banner p {
+    font-size: 18px;
+    font-weight: 400;
+    margin: 0;
+    text-align: center;
+}
+
+/* Error count */
+
+.form-error-banner strong {
+    display: inline-flex;
+
+    justify-content: center;
+    align-items: center;
+
+    width: 35px;
+    height: 35px;
+
+    margin: 0 5px;
+
+    border-radius: 50%;
+
+    background-color: white;
+    color: #dc2626;
+
+    font-weight: 700;
+}
+
+/* See Errors button */
+
+#see-errors-btn {
+    padding: 15px 30px;
+
+    background-color: white;
+    color: #303b4c;
+
+    border: none;
+    border-radius: 7px;
+
+    font-size: 18px;
+    font-weight: 600;
+
+    cursor: pointer;
+
+    transition: background-color 0.3s ease;
+}
+
+#see-errors-btn:hover {
+    background-color: #eeeeee;
+}
